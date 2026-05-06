@@ -14,6 +14,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "tr_TR",
   },
+  verification: {
+    google: "MwzSgDXu_x4ylgE8xGrHxqNSvXiBcHjx3A5rmBrA_S4",
+  },
 };
 
 import Navbar from "@/components/layout/Navbar";
